@@ -65,8 +65,10 @@ dependencies {
     implementation("androidx.compose.ui:ui:$compose_version")
     implementation("androidx.compose.material:material:$compose_version")
     implementation("androidx.compose.ui:ui-tooling-preview:$compose_version")
+    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.4.1")
 
-    implementation("androidx.core:core-ktx:")
+
+    implementation("androidx.core:core-ktx")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx")
     implementation("androidx.activity:activity-compose")
     implementation(platform("androidx.compose:compose-bom:2023.08.00"))
